@@ -1,0 +1,24 @@
+# Python uchun
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# OS fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+*.log
+
+# IDE konfiguratsiya fayllari
+.vscode/
+.idea/
+
+# Linux fayllari
+*.swp
